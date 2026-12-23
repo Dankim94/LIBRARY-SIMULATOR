@@ -66,6 +66,11 @@ class User:
     def infos(self):
         print(f"ID : {self.id}, NOM : {self.nom}, EMAIL : {self.email}")
 
+    def borrow_user(self,media):
+        pass
+
+
+
 class Library:
     def __init__(self,nom,medias):
         self.nom = nom
@@ -85,3 +90,6 @@ class Library:
             print("Le média est disponible ! ")
         else:
             print("Le média n'est pas disponible !")
+
+class Young_Library(Library):
+    pass
